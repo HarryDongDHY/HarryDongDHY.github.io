@@ -12,32 +12,14 @@
 </template>
 
 <script setup>
-import { ref, provide, onMounted, onUnmounted } from 'vue'
+import { onMounted, onUnmounted } from 'vue'
+import { useImagePreview } from '@/composables/useImagePreview.js'
 
-const preview = ref({ show: false, images: [], index: 0 })
+const { preview, closePreview, prevImage, nextImage } = useImagePreview()
 
-const openPreview = (images, idx) => {
-  preview.value = { show: true, images, index: idx }
-  document.body.style.overflow = 'hidden'
-}
-const closePreview = () => {
-  preview.value.show = false
-  document.body.style.overflow = ''
-}
-const prevImage = () => {
-  preview.value.index =
-    preview.value.index <= 0 ? preview.value.images.length - 1 : preview.value.index - 1
-}
-const nextImage = () => {
-  preview.value.index =
-    preview.value.index >= preview.value.images.length - 1 ? 0 : preview.value.index + 1
-}
 const handleKeydown = (e) => {
   if (e.key === 'Escape') closePreview()
 }
-
-provide('openPreview', openPreview)
-
 onMounted(() => window.addEventListener('keydown', handleKeydown))
 onUnmounted(() => window.removeEventListener('keydown', handleKeydown))
 </script>

@@ -27,9 +27,9 @@
 </template>
 
 <script setup>
-import { inject } from 'vue'
+import { useImagePreview } from '@/composables/useImagePreview.js'
 import { useSiteData } from '@/composables/useSiteData.js'
 
 const { lifeList } = useSiteData()
-const openPreview = inject('openPreview')
+const { openPreview } = useImagePreview()
 </script>

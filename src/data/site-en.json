@@ -1,33 +1,40 @@
 {
   "about": [
     {
-      "content": "Harry Dong is a master's student (2024-entry) in the School of Computer Science, Nanjing Audit University.<br><br>His research interests include federated learning, federated graph learning, edge computing, and privacy-preserving machine learning. His current research focuses on data heterogeneity, noise robustness, communication efficiency, and edge deployment in federated learning under complex and heterogeneous environments.<br><br>He currently presides over one Jiangsu Provincial Postgraduate Research and Practice Innovation Program. He has published one academic paper, with another paper under external review. He has publicly disclosed two invention patents, with one additional patent under acceptance. He has won three provincial-level and above awards.<br><br>In terms of engineering practice, he has more than half a year of front-end development experience and is proficient in the Vue framework. In the summer of 2025, he interned at the Beijing headquarters of COFCO Group as a Big Data Analyst, solidifying his capabilities in data analysis, data processing and practical project implementation."
+      "content": "Harry Dong is a master's student (2024-entry) in the School of Computer Science, Nanjing Audit University.<br><br>His research interests include federated learning, federated graph learning, edge computing, and privacy-preserving machine learning. His current research focuses on data heterogeneity, noise robustness, communication efficiency, and edge deployment in federated learning under complex and heterogeneous environments.<br><br>He currently presides over one Jiangsu Provincial Postgraduate Research and Practice Innovation Program. He has published one academic paper, with another paper under external review. He has publicly disclosed three invention patents. He has won three provincial-level and above awards.<br><br>He is a recipient of the 2026 National Scholarship for Postgraduate Students and the 2026 First-class Postgraduate Academic Scholarship (Ranked 1st).<br><br>In terms of engineering practice, he has more than half a year of front-end development experience and is proficient in the Vue framework. In the summer of 2025 and from September 2026 to the present, he interned at the Audit Department of COFCO Group, working on big data auditing, solidifying his capabilities in data analysis, data processing and practical project implementation."
     }
   ],
   "news": [
     {
-      "img": "/pic/news1.jpg",
+      "img": "/pic/news5.png",
+      "title": "Invited to Share Experience as an Outstanding Current Student at the 2026 Graduate Orientation for the School of Computer Science",
+      "date": "2026-09-07",
+      "desc": "Shared growth insights across multiple dimensions, including literature review, research direction selection, experiment execution, paper writing, and work-life balance, and offered suggestions for incoming students facing orientation confusion, such as proactive communication, setting goals early, and long-term accumulation.",
+      "link": "https://mp.weixin.qq.com/s/yWsJcxWwuriTW-kIjTiWJw"
+    },
+    {
+      "img": "/pic/news4.jpg",
       "title": "Performed three shows at Nanjing Audit University Graduation Concert 2026",
       "date": "2026-06-22",
       "desc": "Performed three songs: 《把你的名字念一万遍》,《远山如昨》,《南屏晚钟》",
       "link": "https://mp.weixin.qq.com/s/mbCSMTfBRRKTtg2WPa6--Q"
     },
     {
-      "img": "/pic/news2.jpg",
+      "img": "/pic/news3.jpg",
       "title": "Participated in the 26th Top-10 Singer Final and won the runner-up",
       "date": "2026-05-17",
       "desc": "Songs: 《假如爱有天意》,《阿楚姑娘》",
       "link": "https://mp.weixin.qq.com/s/ApCDSJGJ_aUsiJhQ6o3KTQ"
     },
     {
-      "img": "/pic/news3.png",
+      "img": "/pic/news2.png",
       "title": "Invited Speaker for the Seminar “Empowering Learning and Research with AI Tools”",
       "date": "2025-04-29",
       "desc": "Delivered a keynote sharing practical skills and experience of AI-enabled scientific research, efficient learning and paper-assisted writing.",
       "link": "https://mp.weixin.qq.com/s/LeIlWTeBLurZHNxoSgPbVg?poc_token=HBkhiGqjStrtixOjgV2zwHQ0SpvPWQGNeXZjsHwW"
     },
     {
-      "img": "/pic/news4.png",
+      "img": "/pic/news1.png",
       "title": "Invited Speaker for the 6th \"Runze Youth Talk\" Event",
       "date": "2025-03-12",
       "desc": "Shared experience on academic growth, scientific research exploration and comprehensive quality development.",
@@ -48,7 +55,10 @@
       "content": "Shen F, Dong H, Xu C, et al. HeliFed: A Dual-Helix Framework for Noise-Robust Federated Learning [J]. Information Sciences, 2026: 123460.(CCF B / JCR Q1)"
     },
     {
-      "content": "Shen F, Dong H, et al. MAGMA: Communication-Efficient One-Shot Federated Graph Learning for Highly Heterogeneous Mobile Edge Networks. IEEE Transactions on Mobile Computing(CCF A / JCR Q1, Under Review)"
+      "content": "Shen F, Dong H, et al. MAGMA: Moment Alignment and Global Mixing for One-Shot Federated Graph Learning. Neural Networks(CCF B / JCR Q1, Under Review)"
+    },
+    {
+      "content": "Shen F, Dong H, et al. FedGDDC: Communication-Efficient Federated Learning via Grouped Dual-Momentum Distillation and Dual-Dimension Compression. IEEE Transactions on Mobile Computing(CCF A / JCR Q1, Under Review)"
     }
   ],
   "patent": [
@@ -59,10 +69,18 @@
       "content": "Shen F, Su W, Liu Z, Dong H, et al. A Federated Classifier Optimization Method Based on Knowledge Distillation. Chinese Invention Patent, CN121705684A."
     },
     {
-      "content": "Shen F, Dong H, et al. Moment Alignment and Global Mixing Method and System for One-Shot Federated Graph Learning. Chinese Invention Patent (Under acceptance)"
+      "content": "Shen F, Dong H, et al. Moment Alignment and Global Mixing Method and System for One-Shot Federated Graph Learning. Chinese Invention Patent, CN122964608A."
     }
   ],
   "honor": [
+    {
+      "title": "First-class Postgraduate Scholarship(Ranked 1st)",
+      "year": "2026"
+    },
+    {
+      "title": "National Scholarship for Postgraduate Students",
+      "year": "2026"
+    },
     {
       "title": "Runner-up, 26th Campus Top-10 Singer Contest of Nanjing Audit University",
       "year": "2026"
