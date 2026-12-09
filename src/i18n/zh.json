@@ -22,5 +22,8 @@
   "life": "个人生活",
   "contact": "联系方式",
   "projects": "项目",
-  "publications": "论文"
+  "publications": "论文",
+  "more": "更多",
+  "contactWelcome": "欢迎您与我联系",
+  "contactWelcomeDesc": "如果您对我的研究或项目感兴趣，欢迎随时通过右侧方式联系我。"
 }

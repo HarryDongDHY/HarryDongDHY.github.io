@@ -3,17 +3,27 @@
   margin-bottom: 20px;
   border-left: 5px solid #3182ce;
   padding-left: 14px;
-  color:#1a202c;
+  color: #1a202c;
 }
-.panel p { color:#374151; font-size:16px; }
-.panel ul { color:#374151; font-size:16px; }
-.panel li { margin-bottom:10px; }
+.panel p {
+  color: #374151;
+  font-size: 16px;
+}
+.panel ul {
+  color: #374151;
+  font-size: 16px;
+}
+.panel li {
+  margin-bottom: 10px;
+}
 
-.research-section { margin-bottom:32px; }
+.research-section {
+  margin-bottom: 32px;
+}
 .research-subtitle {
-  font-size:19px;
-  margin:16px 0 12px;
-  color:#2d3748;
+  font-size: 19px;
+  margin: 16px 0 12px;
+  color: #2d3748;
 }
 
 .project-card {
@@ -24,12 +34,19 @@
   box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
   transition: all 0.28s ease;
 }
-.project-card:hover{
+.project-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 24px rgba(49,130,206,0.14);
+  box-shadow: 0 10px 24px rgba(49, 130, 206, 0.14);
 }
-.project-card h3 { margin-bottom: 8px; font-size:18px; color:#1a202c; }
-.project-card p { color: #4a5568; font-size: 15.5px; }
+.project-card h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+  color: #1a202c;
+}
+.project-card p {
+  color: #4a5568;
+  font-size: 15.5px;
+}
 
 .pub-list {
   display: flex;
@@ -42,7 +59,11 @@
   gap: 20px;
 }
 
-.news-card-list { display: flex; flex-direction: column; gap: 24px; }
+.news-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
 .news-card {
   background: #ffffff;
   border-radius: 12px;
@@ -53,14 +74,34 @@
 }
 .news-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(49,130,206,0.14);
+  box-shadow: 0 10px 24px rgba(49, 130, 206, 0.14);
 }
-.news-img-wrap { flex-shrink: 0; width: 220px; }
-.news-img { width: 100%; height: 100%; object-fit: cover; }
-.news-body { padding: 20px; }
-.news-title { font-size: 18px; color:#1a202c; margin-bottom: 6px; }
-.news-date { font-size:14px; color:#718096; margin-bottom:10px; }
-.news-desc { font-size:15.5px; color:#4a5568; }
+.news-img-wrap {
+  flex-shrink: 0;
+  width: 220px;
+}
+.news-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.news-body {
+  padding: 20px;
+}
+.news-title {
+  font-size: 18px;
+  color: #1a202c;
+  margin-bottom: 6px;
+}
+.news-date {
+  font-size: 14px;
+  color: #718096;
+  margin-bottom: 10px;
+}
+.news-desc {
+  font-size: 15.5px;
+  color: #4a5568;
+}
 .news-link {
   display: inline-block;
   margin-top: 8px;
@@ -86,16 +127,34 @@
 }
 .moment-item:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(49,130,206,0.14);
+  box-shadow: 0 10px 24px rgba(49, 130, 206, 0.14);
 }
-.moment-name { font-weight: bold; font-size: 16px; color: #2d3748; }
-.moment-content { margin: 10px 0; line-height: 1.7; color: #2d3748; }
-.moment-img-wrap { display: grid; gap: 8px; }
-.moment-img-wrap:has(> img:nth-child(1):last-child) { grid-template-columns: 1fr; max-width: 260px; }
+.moment-name {
+  font-weight: bold;
+  font-size: 16px;
+  color: #2d3748;
+}
+.moment-content {
+  margin: 10px 0;
+  line-height: 1.7;
+  color: #2d3748;
+}
+.moment-img-wrap {
+  display: grid;
+  gap: 8px;
+}
+.moment-img-wrap:has(> img:nth-child(1):last-child) {
+  grid-template-columns: 1fr;
+  max-width: 260px;
+}
 .moment-img-wrap:has(> img:nth-child(2):last-child),
 .moment-img-wrap:has(> img:nth-child(3):last-child),
-.moment-img-wrap:has(> img:nth-child(4):last-child) { grid-template-columns: repeat(2, 1fr); }
-.moment-img-wrap:has(> img:nth-child(5)) { grid-template-columns: repeat(3, 1fr); }
+.moment-img-wrap:has(> img:nth-child(4):last-child) {
+  grid-template-columns: repeat(2, 1fr);
+}
+.moment-img-wrap:has(> img:nth-child(5)) {
+  grid-template-columns: repeat(3, 1fr);
+}
 .moment-img {
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -104,22 +163,43 @@
   cursor: zoom-in;
   transition: opacity 0.2s;
 }
-.moment-img:hover { opacity: 0.85; }
-.moment-footer { margin-top: 10px; font-size: 13px; color: #718096; }
+.moment-img:hover {
+  opacity: 0.85;
+}
+.moment-footer {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #718096;
+}
 
-.preview-fade-enter-from, .preview-fade-leave-to { opacity: 0; }
-.preview-fade-enter-active, .preview-fade-leave-active { transition: opacity 0.25s ease; }
+.preview-fade-enter-from,
+.preview-fade-leave-to {
+  opacity: 0;
+}
+.preview-fade-enter-active,
+.preview-fade-leave-active {
+  transition: opacity 0.25s ease;
+}
 .preview-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0,0,0,0.85);
+  background: rgba(0, 0, 0, 0.85);
   z-index: 9999;
   display: grid;
   place-items: center;
   padding: 24px;
 }
-.preview-container { position: relative; max-width: 90vw; max-height: 90vh; }
-.preview-img { max-width: 90vw; max-height: 90vh; object-fit: contain; border-radius: 4px; }
+.preview-container {
+  position: relative;
+  max-width: 90vw;
+  max-height: 90vh;
+}
+.preview-img {
+  max-width: 90vw;
+  max-height: 90vh;
+  object-fit: contain;
+  border-radius: 4px;
+}
 .preview-close {
   position: absolute;
   top: -36px;
@@ -140,15 +220,23 @@
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(255,255,255,0.2);
+  background: rgba(255, 255, 255, 0.2);
   color: #fff;
-  font-size:22px;
+  font-size: 22px;
   cursor: pointer;
 }
-.preview-btn.prev { left: -54px; }
-.preview-btn.next { right: -54px; }
+.preview-btn.prev {
+  left: -54px;
+}
+.preview-btn.next {
+  right: -54px;
+}
 
-.contact-card-list { display: flex; flex-direction: column; gap: 16px; }
+.contact-card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
 .contact-card {
   background: #ffffff;
   padding: 20px 24px;
@@ -158,7 +246,7 @@
 }
 .contact-card:hover {
   transform: translateY(-3px);
-  box-shadow: 0 10px 24px rgba(49,130,206,0.14);
+  box-shadow: 0 10px 24px rgba(49, 130, 206, 0.14);
 }
 .contact-label {
   font-size: 14px;
@@ -168,22 +256,249 @@
   align-items: center;
   gap: 8px;
 }
-.contact-icon { font-size: 18px; color:#3182ce; }
-.contact-value { font-size: 16px; color: #2d3748; }
+.contact-icon {
+  font-size: 18px;
+  color: #3182ce;
+}
+.contact-value {
+  font-size: 16px;
+  color: #2d3748;
+}
 .contact-value a {
   color: #3182ce;
   text-decoration: none;
   position: relative;
 }
-.contact-value a::after{
-  content:'';
-  position:absolute;
-  left:0;
-  bottom:0;
-  width:0;
-  height:2px;
-  background:#3182ce;
+.contact-value a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: #3182ce;
   transition: width 0.3s ease;
 }
-.contact-value a:hover::after{ width:100%; }
-.contact-value a:hover { color:#2b6cb0; }
+.contact-value a:hover::after {
+  width: 100%;
+}
+.contact-value a:hover {
+  color: #2b6cb0;
+}
+
+/* 主页分区标题与更多按钮 */
+.home-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.home-section-head h2 {
+  margin: 0;
+  font-size: 22px;
+  /* 加上和 panel h2 一样的左边框样式 */
+  border-left: 5px solid #3182ce;
+  padding-left: 14px;
+  color: #1a202c;
+}
+
+.more-btn {
+  background: none;
+  border: none;
+  color: #2b6cb0;
+  font-size: 15px;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.more-btn:hover {
+  background: #ebf4ff;
+}
+
+/* 主页横排三项 */
+.card-list-horizontal {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  overflow: visible;
+}
+
+.card-list-horizontal > * {
+  flex: 0 0 calc((100% - 40px) / 3);
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* 新闻卡片横排时改纵向，图片固定高度 */
+.card-list-horizontal .news-card {
+  flex-direction: column;
+}
+
+.card-list-horizontal .news-img-wrap {
+  width: 100%;
+  height: 160px;
+}
+
+.card-list-horizontal .news-img {
+  height: 100%;
+}
+
+.card-list-horizontal .news-body {
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* 项目卡片横排时去掉底部间距并允许收缩 */
+.card-list-horizontal .project-card {
+  margin-bottom: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* 单行省略：标题、日期、项目标题 */
+.card-list-horizontal .news-title,
+.card-list-horizontal .news-date,
+.card-list-horizontal .project-card h3 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+/* 多行省略：新闻描述、项目描述 */
+.card-list-horizontal .news-desc,
+.card-list-horizontal .project-card p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: normal;
+  min-width: 0;
+}
+
+/* =========================================
+   主页联系方式左右布局与纵向排列
+   ========================================= */
+
+.home-contact {
+  display: flex;
+  align-items: stretch;
+  gap: 40px;
+}
+
+.home-contact-left {
+  flex: 0 0 240px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  transition: all 0.28s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.home-contact-left:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(49, 130, 206, 0.14);
+}
+
+/* 标题：动态五颜六色流光 */
+.home-contact-title {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.5px;
+
+  background: linear-gradient(
+    90deg,
+    #ff4d6d,
+    #ff9f1c,
+    #ffe66d,
+    #2ec4b6,
+    #3a86ff,
+    #8338ec,
+    #ff4d6d
+  );
+  background-size: 400% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  animation: contactRainbowFlow 6s linear infinite;
+}
+
+@keyframes contactRainbowFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 400% 50%;
+  }
+}
+
+/* 描述：保持原样，不加流光和扫光 */
+.home-contact-desc {
+  margin: 0;
+  font-size: 15px;
+  color: #4a5568;
+  line-height: 1.7;
+}
+
+.home-contact-right {
+  flex: 1;
+  min-width: 0;
+}
+
+/* 强制主页右侧的联系卡片纵向排列（覆盖横排的 1/3 宽度） */
+.home-contact-right .card-list-horizontal {
+  flex-direction: column;
+  gap: 16px;
+}
+
+.home-contact-right .card-list-horizontal > * {
+  flex: none;
+  width: 100%;
+}
+
+/* 针对主页项目模块，强制卡片纵向排列 */
+.home-project .card-list-horizontal {
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* 覆盖横排的 1/3 宽度，让项目卡片占满宽度 */
+.home-project .card-list-horizontal > * {
+  flex: none;
+  width: 100%;
+}
+
+/* 小屏时联系方式上下排列 */
+@media (max-width: 900px) {
+  .home-contact {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 20px;
+  }
+  .home-contact-left {
+    flex: none;
+    width: 100%;
+  }
+  .home-contact-right {
+    width: 100%;
+  }
+}
+
+/* 减少动态效果偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .home-contact-title {
+    animation: none;
+  }
+}

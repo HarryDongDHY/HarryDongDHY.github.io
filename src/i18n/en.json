@@ -22,5 +22,8 @@
   "life": "Life",
   "contact": "Contact",
   "projects": "Projects",
-  "publications": "Publications"
+  "publications": "Publications",
+  "more": "more",
+  "contactWelcome": "Welcome to contact me",
+  "contactWelcomeDesc": "If you are interested in my research or projects, feel free to reach out via the methods on the right."
 }

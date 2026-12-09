@@ -18,6 +18,6 @@ export function useSiteData() {
     patentList: computed(() => siteData.value.patent), // 新增专利数据
     honorList: computed(() => siteData.value.honor),
     lifeList: computed(() => siteData.value.life),
-    contactList: computed(() => siteData.value.contact)
+    contactList: computed(() => siteData.value.contact),
   }
 }
