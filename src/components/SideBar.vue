@@ -1,6 +1,6 @@
 <template>
   <div class="sidebar">
-    <img class="avatar" src="/pic/HarryDong.jpg" :alt="$t('avatarAlt')" />
+    <img class="avatar" src="/pic/HarryDong.png" :alt="$t('avatarAlt')" />
     <div class="name">{{ $t('name') }}</div>
     <div class="bio">{{ $t('bio') }}</div>
     <div class="links">
